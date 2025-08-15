@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: products2-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/products
+logging:
+  level:
+    org.springframework.data.mongodb.core.MongoTemplate: DEBUG
+    org.mongodb.driver: DEBUG
+
+#SERVER
+server:
+  port: 8083
+
+#EUREKA
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
